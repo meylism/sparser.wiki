@@ -1,3 +1,4 @@
 * [[Introduction]]
 * [[Appendix]]
-  * [[On Java's String Search Performance|Appendix#stringsearchinginjava]]
+  * [[Java's String Search Performance|Appendices#stringsearchinginjava]]
+  
