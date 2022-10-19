@@ -1,3 +1,3 @@
 * [[Introduction|Home]]
 * [[Appendices]]
-  * [[Java's String Search Performance|Appendices#stringsearchinginjava]]
+  * [[Parallelization in Java|Appendices#parallelizationinjava]]
