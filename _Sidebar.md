@@ -1,3 +1,7 @@
 * [[Introduction|Home]]
-* [[Appendices]]
+* [[Architecure|Architecture]]
+* [[Optimization in Sparser|Optimization]]
+* [[Benchmarks|Benchmarks]]
+* [[Integration|Integration]]
+* [[Appendices|Appendices]]
   * [[Parallelization in Java|Appendices#parallelizationinjava]]
